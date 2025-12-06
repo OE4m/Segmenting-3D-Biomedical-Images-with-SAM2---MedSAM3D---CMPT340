@@ -70,3 +70,28 @@ Frontend/Interaction: Unity Engine (C#)
 Data Processing: NumPy, Nibabel (for NIfTI handling)
 
 Environment: Conda, Linux/Windows Subsystem
+
+## Contributors
+
+Developed as a group project for **CMPT 340: Biomedical Computing** at SFU.
+
+* **Alex Cai** - **Core Algorithm Developer**
+    * Implemented key segmentation approaches (Automated Mask, Video Predictor, Hybrid) and preprocessing pipelines.
+    * Integrated custom manual segmentation logic into the final hybrid predictor.
+
+* **Minghao Ke** - **Data Engineer & QA**
+    * Sourced and validated medical datasets for segmentation tasks.
+    * Conducted rigorous model performance testing and provided environmental setup support.
+
+* **Curtis Pu** - **DevOps & Validation Engineer**
+    * Configured the SAM2 environment and dependencies.
+    * Developed Python test scripts for video manual segmentation and validated masking capabilities.
+
+* **Ethan Gore** - **Graphics Programmer**
+    * Engineered the entire 3D rendering component.
+    * Implemented custom algorithms for mask data compression and decompression to optimize rendering.
+
+* **Varghese Bobus** - **Project Lead & Unity Engineer**
+    * Managed project scope and researched implementation viability.
+    * Developed the Unity frontend, including the custom "Autobox" tool and JSON parsers for Python-Unity communication.
+    * Built automation scripts (shell/batch) to streamline the workflow between Unity and the backend.
